@@ -1,4 +1,4 @@
-# ♞ Xadrez 3D
+# ♞ Xadrezz
 
 Xadrez em 3D para jogar no navegador, inspirado na experiência do chess.com.
 

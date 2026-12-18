@@ -867,7 +867,7 @@ function pgn() {
   const ainame = `Computador nível ${state.level}`;
   const wn = state.mode === 'ai' ? (state.human === WHITE ? 'Você' : ainame) : 'Brancas';
   const bn = state.mode === 'ai' ? (state.human === BLACK ? 'Você' : ainame) : 'Pretas';
-  let hd = `[Event "Xadrez 3D"]\n[Site "${location.host || 'local'}"]\n[Date "${date}"]\n[White "${wn}"]\n[Black "${bn}"]\n[Result "${r}"]\n`;
+  let hd = `[Event "Xadrezz"]\n[Site "${location.host || 'local'}"]\n[Date "${date}"]\n[White "${wn}"]\n[Black "${bn}"]\n[Result "${r}"]\n`;
   if (state.startFen !== START_FEN) hd += `[SetUp "1"]\n[FEN "${state.startFen}"]\n`;
   const startBlack = state.startFen.split(' ')[1] === 'b';
   let num = parseInt(state.startFen.split(' ')[5] || '1', 10) || 1, body = '';
